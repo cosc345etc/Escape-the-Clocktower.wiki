@@ -9,12 +9,13 @@
 6. [What Else Already Does What Our Program Does?](##WhatElseAlreadyDoesWhatOurProgramDoes?)
 7. [What Does Ours Do Differently?](##WhatDoesOursDoDifferently?)
 
-## What Is It?
+<a name="What Is It?"></a>
+## What Is It? 
 Escape the Clocktower (EtC) is a first-person grid-based dungeon-crawler being developed exclusively for Andrew Trotman’s laptop. EtC will feature a step-based movement system, 120 by 180 black and white image display, compelling bureaucracy-based puzzle-solving, and a host of colourful (though not literally) characters to interact with.
 
 The game takes place in the fictional institution of Ogato University in a parallel universe not entirely unlike our own. You play as the protagonist: an unnamed student who has woken up in the top floor of the university’s clocktower. Armed with nothing but a hangover and a bed-sheet toga, can you avoid humiliation, dodge expulsion, and, ultimately, escape the clocktower?
 
-## How Are We Going To Make It?
+## How Are We Going To Make It? <a name="How Are We Going To Make It?"></a>
 Escape the Clocktower will be written in C, with the aid of the Allegro library for handling graphics, user inputs and GUI windows. Our code will be written using the Allman layout.
 
 In order to ensure that the group is all in understanding with the current progress of the project, and that there are no misunderstandings in the implementation of features, we have a private Discord channel. This allows us to communicate outside of lab times. We also have a weekly meeting scheduled on Wednesday mornings at 10am.
@@ -25,14 +26,16 @@ In terms of game specifics, we will need to create a data structure to represent
 
 The narrative of the game be will designed in drafts. The first draft will provide guidance on what game mechanics would be useful to include. Later iterations will refine the narrative so that it doesn't rely on any elements that prove impractical to implement.
 
-## Obstacles
+<a name="Obstacles"></a>
+## Obstacles 
 The core function of our game engine is to take a “map” containing a player object, and display the appropriate graphical representation of what the player can see. This is a non-trivial task in C, especially when we are working with a code limit. Part of our solution is to take advantage of the Allegro software library which includes image display tools, but given how crucial this function is to the project, we are still devoting the majority of our alpha development time to this task.
 
 The code limit will inevitably constrain what gameplay mechanics we can implement. This will inform both our narrative and level design; we are conscious of trying to keep the game fun but feature-minimal.
 
 This is the first software publication for every member of the team. As such, we need to drastically upskill in Make, learn how to effectively test our code, and how to effectively version control and bug-track—all of which detracts from our fundamental development time.
 
-## Who’s Making It?
+<a name="Who’s Making It?"></a>
+## Who’s Making It? 
 Every member of the group is effectively a programmer, but in addition we have assigned specific areas of responsibility according to our strengths and weaknesses.
 
 **Lead Programmer -** _Anaru Hudson_  
@@ -47,6 +50,7 @@ Stefan enjoys C and is keen to extend his C programming knowledge.
 **Art and Design -** _Mickey Treadwell_  
 Mickey is the least experienced C programming in the group, but the most experienced pixel artist. He will be using the assignment as a means to upskill in C, while contributing the lion’s share of art assets and helping with administration.
 
+<a name="How Long Will It Take To Make?"></a>
 ## How Long Will It Take To Make?
 We have a hard deadline of the 
 May 27th 2019 for the alpha release, 
@@ -59,6 +63,8 @@ and a tentative deadline of 30th September for a full release.
 Accordingly we have planned out development schedule as follows:
 **GANTT CHART GOES HERE**
 
+
+<a name="What Else Already Does What Our Program Does?"></a>
 ## What Else Already Does What Our Program Does?
 Escape the clocktower draws inspiration from previous first-person grid-based dungeon-crawlers like Wizardry, Scarab of Ra, and Dungeon Master. 
 It shares the step-wise movement system common to other games of the genre, a simple inventory system similar to Scarab of Ra, a dialogue system like that of the later Dungeon Master games, and a graphical style reminiscent of Wizardry: Proving Grounds of the Mad Overlord.
@@ -67,6 +73,7 @@ The mechanical similarity between Escape The Clocktower and its predecessors is 
 
 The stylistic similarities are entirely voluntary and deliberate however. The project brief doesn’t specify any display resolution, and it would cost no more code to call higher quality images. The black and white retro aesthetic is intended as an homage to Wizardry and similar pioneers of the genre. It also gives us an opportunity to poke fun at the game itself, which appears ridiculously anachronistic at the time of development.
 
+<a name="What Does Ours Do Differently?"></a>
 ## What Does Ours Do Differently?
 Even games that are mechanically similar are inherently a unique experience to play, hence the existence of genre games (or, more broadly, genre fiction). This is especially true of narrative driven video games: Escape the Clocktower tells a unique story, and it does so in a unique style.
 
