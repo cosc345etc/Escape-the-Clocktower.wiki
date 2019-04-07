@@ -1,5 +1,7 @@
 # Welcome to the Escape-the-Clocktower wiki!
 
+<img src="https://github.com/cosc345etc/Escape-the-Clocktower/blob/master/Escape%20The%20Clocktower.png" alt="Your image title" width="1500"/>
+
 # Table of contents
 1. [What Is It?](##Introduction)
 2. [How Are We Going To Make It?](##HowAreWeGoingToMakeIt?)
