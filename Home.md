@@ -13,14 +13,14 @@
 
 <a name="What Is It?"></a>
 ## What Is It? 
-Escape the Clocktower (EtC) is a first-person grid-based dungeon-crawler being developed exclusively for Andrew Trotman’s laptop. EtC will feature a step-based movement system, 120 by 180 black and white image display, compelling bureaucracy-based puzzle-solving, and a host of colourful (though not literally) characters to interact with.
+Escape the Clocktower (EtC) is a first-person grid-based dungeon-crawler it will contain compelling bureaucracy-based puzzle-solving, and a host of colourful characters to interact with.
 
-The game takes place in the fictional institution of Ogato University in a parallel universe not entirely unlike our own. You play as the protagonist: an unnamed student who has woken up in the top floor of the university’s clocktower. Armed with nothing but a hangover and a bed-sheet toga, can you avoid humiliation, dodge expulsion, and, ultimately, escape the clocktower?
+The game takes place in the fictional institution of "Ogato University" in a parallel universe not entirely unlike our own. You play as the protagonist: an unnamed student who has woken up in the top floor of the University’s creepy clocktower. Armed with nothing but a hangover and a bed-sheet toga, can you avoid humiliation, dodge expulsion and ultimately, escape the clocktower?
 
 ## How Are We Going To Make It? <a name="How Are We Going To Make It?"></a>
-Escape the Clocktower will be written in C, with the aid of the Allegro library for handling graphics, user inputs and GUI windows. Our code will be written using the Allman layout.
+Escape the Clocktower will be written in C, with the aid of the Allegro library [Allegro](https://liballeg.org/) for handling graphics, user inputs and GUI windows. Our code will be written using the Allman layout.
 
-In order to ensure that the group is all in understanding with the current progress of the project, and that there are no misunderstandings in the implementation of features, we have a private Discord channel. This allows us to communicate outside of lab times. We also have a weekly meeting scheduled on Wednesday mornings at 10am.
+In order to ensure that the group is all in understanding with the current progress of the project, and that there are no misunderstandings in the implementation of features, we have a private Discord channel. This allows us to communicate outside of lab times. 
 
 Any documentation and art is hosted on Google Drive documents, and shared via our Discord channel. Our Github repository will also host our code base, and any other necessary files.
 
@@ -38,7 +38,6 @@ This is the first software publication for every member of the team. As such, we
 
 <a name="Who’s Making It?"></a>
 ## Who’s Making It? 
-Every member of the group is effectively a programmer, but in addition we have assigned specific areas of responsibility according to our strengths and weaknesses.
 
 **Lead Programmer -** _Anaru Hudson_  
 While not necessarily having the most experience with C,  Anaru is very keen to build on and extend his C programming knowledge. Also having never developed a game before, Anaru is interested in learning more about handling problems such as rendering graphics/images, and the internal data structures of the game—specifically the storing and navigation of mazes.
@@ -53,30 +52,40 @@ Stefan enjoys C and is keen to extend his C programming knowledge.
 Mickey is the least experienced C programming in the group, but the most experienced pixel artist. He will be using the assignment as a means to upskill in C, while contributing the lion’s share of art assets and helping with administration.
 
 <a name="How Long Will It Take To Make?"></a>
-## How Long Will It Take To Make?
-We have a hard deadline of the 
-May 27th 2019 for the alpha release, 
-Navigating a single level 
-Interactivity with an item
-a tentative deadline of July 29th for a beta release, 
-NPC's
-Multiple levels
-and a tentative deadline of 30th September for a full release. 
-Accordingly we have planned out development schedule as follows:
-**GANTT CHART GOES HERE**
+As this is the first software publication for every member of the team, we have only been able to formulate a basic set of goals and deadlines for our project.
+
+### Goals to achieve before Alpha release on May 27th
+Navigating a single level of the maze/map with the players character
+Interacting with an item or object within the maze/map with the players character
+Storyboard finished and plot points to be fleshed out
+### Goals to achieve before the Beta release with a tentative deadline of July 29th 
+Player movement/directional input system finalised  
+Multiple maze/map/level development of the “Clocktower”
+The inventory system of the character and any associated quest items 
+### Goals to achieve before Final release with a tentative deadline of 30th September
+Gameplay and testing finalised
+Finishing adding all NPC characters and their interactions with the players character and finalising all quests and quest items.
+Menus and User Interface completed. 
+It would also be good to have a post mortem of the project and identify any required patches or fixes after release.  
+
+Our development schedule is as follows:(dates and times may change) 
+
+<img src="https://github.com/cosc345etc/Escape-the-Clocktower/blob/master/Gantt%20Chart.png" alt="Your image title" width="1000"/>
+
+*Development schedule will probably end up looking nothing like this 
 
 
-<a name="What Else Already Does What Our Program Does?"></a>
-## What Else Already Does What Our Program Does?
-Escape the clocktower draws inspiration from previous first-person grid-based dungeon-crawlers like Wizardry, Scarab of Ra, and Dungeon Master. 
+<a name="What else already does what our program does? is it just another clone?"></a>
+## What else already does what our program does? is it just another clone?
+Escape the clocktower draws inspiration from previous first-person grid-based dungeon-crawlers like [Wizardry](https://en.wikipedia.org/wiki/Wizardry), [Scarab of Ra](https://en.wikipedia.org/wiki/Scarab_of_Ra), and [Dungeon Master](https://en.wikipedia.org/wiki/Dungeon_Master_%28video_game%29). 
 It shares the step-wise movement system common to other games of the genre, a simple inventory system similar to Scarab of Ra, a dialogue system like that of the later Dungeon Master games, and a graphical style reminiscent of Wizardry: Proving Grounds of the Mad Overlord.
 
-The mechanical similarity between Escape The Clocktower and its predecessors is out of necessity: our client specifically requires that the game be written in 1000 lines of C or fewer—an artificial limitation that parallels the mechanical limitations games developers worked with in the era that grid-based rpgs were originally developed.
+The mechanical similarity between Escape The Clocktower and its predecessors is out of necessity: our class project specifically requires that the game be written in 1000 lines of C or fewer—an artificial limitation that parallels the mechanical limitations games developers worked with in the era that grid-based rpgs were originally developed.
 
 The stylistic similarities are entirely voluntary and deliberate however. The project brief doesn’t specify any display resolution, and it would cost no more code to call higher quality images. The black and white retro aesthetic is intended as an homage to Wizardry and similar pioneers of the genre. It also gives us an opportunity to poke fun at the game itself, which appears ridiculously anachronistic at the time of development.
 
-<a name="What Does Ours Do Differently?"></a>
-## What Does Ours Do Differently?
+<a name="What makes us unique snowflakes?"></a>
+## What makes us unique snowflakes?
 Even games that are mechanically similar are inherently a unique experience to play, hence the existence of genre games (or, more broadly, genre fiction). This is especially true of narrative driven video games: Escape the Clocktower tells a unique story, and it does so in a unique style.
 
-The development team are currently attending a university not unlike the University of Ogato, and the intended audience is other inhabitants of that same institution- the program we are producing is extremely bespoke. We are also assuming the audience’s familiarity with the first-person dungeon crawler genre, and intend to subvert their expectations accordingly. Where Etrian Odyssey puts the player in an enchanted dungeon, EtC places the player in a university admin building. Where Eye of the Beholder pits the protagonist against the undead, EtC present fearsome receptionists.
+The development team are currently attending a university not unlike the "University of Ogato", and the intended audience is other inhabitants of that same institution- the program we are producing is extremely bespoke. We are also assuming the audience’s familiarity with the first-person dungeon crawler genre, and intend to subvert their expectations accordingly. Where [Etrian Odyssey](https://en.wikipedia.org/wiki/Etrian_Odyssey) puts the player in an enchanted dungeon, EtC places the player in a university admin building. Where [Eye of the Beholder](https://en.wikipedia.org/wiki/Eye_of_the_Beholder_%28video_game%29) pits the protagonist against the undead, EtC present fearsome receptionists and soulless bureaucrats.
