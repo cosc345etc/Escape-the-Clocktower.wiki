@@ -12,17 +12,19 @@
 7. [What Does Ours Do Differently?](##WhatDoesOursDoDifferently?)
 
 <a name="What Is It?"></a>
-## What Is It? 
-Escape the Clocktower (EtC) is a first-person grid-based dungeon-crawler it will contain compelling bureaucracy-based puzzle-solving, and a host of colourful characters to interact with.
+## So what is "Escape the Clocktower"? And why am I even here? 
+Escape the Clocktower (EtC) is a first-person grid-based dungeon-crawler it will contain compelling bureaucracy-based puzzle-solving, and a host of colourful characters to interact with (hopefully).
 
 The game takes place in the fictional institution of "Ogato University" in a parallel universe not entirely unlike our own. You play as the protagonist: an unnamed student who has woken up in the top floor of the University’s creepy clocktower. Armed with nothing but a hangover and a bed-sheet toga, can you avoid humiliation, dodge expulsion and ultimately, escape the clocktower?
 
+As for the second question, I have no idea but seeing as you're here already read on, maybe you can help us.
+
 ## How Are We Going To Make It? <a name="How Are We Going To Make It?"></a>
-Escape the Clocktower will be written in C, with the aid of the Allegro library [Allegro](https://liballeg.org/) for handling graphics, user inputs and GUI windows. Our code will be written using the Allman layout.
+Escape the Clocktower will be written in C, with the aid of the Allegro library [Allegro](https://liballeg.org/) for handling graphics, user inputs and GUI windows. Our code will be written using the [Allman layout](https://en.wikipedia.org/wiki/Indentation_style#Allman_style) why you ask? because we have too
 
-In order to ensure that the group is all in understanding with the current progress of the project, and that there are no misunderstandings in the implementation of features, we have a private Discord channel. This allows us to communicate outside of lab times. 
+In order to ensure that the group is all in understanding with the current progress of the project, and that there are no misunderstandings in the implementation of features, we have a private Discord channel. 
 
-Any documentation and art is hosted on Google Drive documents, and shared via our Discord channel. Our Github repository will also host our code base, and any other necessary files.
+Any documentation and art is hosted on Google Drive documents, and shared via our Discord channel. Our Github repository will also host our code base, and stuff.
 
 In terms of game specifics, we will need to create a data structure to represent a map, and a player object that will traverse the map. The game is also going to need a system for knowing where the player is in relation to the map structure, and displaying graphics according to the direction the player is facing.
 
@@ -34,10 +36,12 @@ The core function of our game engine is to take a “map” containing a player 
 
 The code limit will inevitably constrain what gameplay mechanics we can implement. This will inform both our narrative and level design; we are conscious of trying to keep the game fun but feature-minimal.
 
-This is the first software publication for every member of the team. As such, we need to drastically upskill in Make, learn how to effectively test our code, and how to effectively version control and bug-track—all of which detracts from our fundamental development time.
+This is the first software publication for every member of the team. As such, we need to drastically upskill and learn how to effectively test our code, use version control and bug-track.
 
 <a name="Who’s Making It?"></a>
-## Who’s Making It? 
+## Who are you, and why should I even care? 
+
+Nobody's, please be gentle with us some of us are even disabled. So... why should **you** care? … for the betterment of humanity? .. stop world hunger? ... peace and unity? No something far more important than all of that, because you don't want us to fail are course.
 
 **Lead Programmer -** _Anaru Hudson_  
 While not necessarily having the most experience with C,  Anaru is very keen to build on and extend his C programming knowledge. Also having never developed a game before, Anaru is interested in learning more about handling problems such as rendering graphics/images, and the internal data structures of the game—specifically the storing and navigation of mazes.
@@ -74,8 +78,7 @@ Our development schedule is as follows:(dates and times may change)
 
 *Development schedule will probably end up looking nothing like this 
 
-
-<a name="What else already does what our program does? is it just another clone?"></a>
+<a name="What Else Already Does What Our Program Does?"></a>
 ## What else already does what our program does? is it just another clone?
 Escape the clocktower draws inspiration from previous first-person grid-based dungeon-crawlers like [Wizardry](https://en.wikipedia.org/wiki/Wizardry), [Scarab of Ra](https://en.wikipedia.org/wiki/Scarab_of_Ra), and [Dungeon Master](https://en.wikipedia.org/wiki/Dungeon_Master_%28video_game%29). 
 It shares the step-wise movement system common to other games of the genre, a simple inventory system similar to Scarab of Ra, a dialogue system like that of the later Dungeon Master games, and a graphical style reminiscent of Wizardry: Proving Grounds of the Mad Overlord.
@@ -84,7 +87,7 @@ The mechanical similarity between Escape The Clocktower and its predecessors is 
 
 The stylistic similarities are entirely voluntary and deliberate however. The project brief doesn’t specify any display resolution, and it would cost no more code to call higher quality images. The black and white retro aesthetic is intended as an homage to Wizardry and similar pioneers of the genre. It also gives us an opportunity to poke fun at the game itself, which appears ridiculously anachronistic at the time of development.
 
-<a name="What makes us unique snowflakes?"></a>
+<a name="What Does Ours Do Differently?"></a>
 ## What makes us unique snowflakes?
 Even games that are mechanically similar are inherently a unique experience to play, hence the existence of genre games (or, more broadly, genre fiction). This is especially true of narrative driven video games: Escape the Clocktower tells a unique story, and it does so in a unique style.
 
